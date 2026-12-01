@@ -29,7 +29,7 @@ app.use("/api/admin", adminRoutes);
 app.get("/", (req, res) => {
   res.json({
     success: true,
-    message: "Simran Day/Night Spa Backend is running successfully!",
+    message: "Simran DayNight Spa Backend is running successfully!",
   });
 });
 

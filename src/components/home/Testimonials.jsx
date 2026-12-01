@@ -152,7 +152,7 @@ const Testimonials = () => {
             </span>
 
             <p className="text-sm text-[#62675E]">
-              Client experiences at Simran Day/Night Spa
+              Client experiences at Simran DayNight Spa
             </p>
           </div>
         </FadeIn>

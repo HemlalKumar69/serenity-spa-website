@@ -40,7 +40,7 @@ const GalleryPreview = () => {
               </div>
 
               <p className="mt-5 text-sm leading-7 text-[#62675E] sm:text-base">
-                Take a glimpse inside Simran Day/Night Spa in New Digha,
+                Take a glimpse inside Simran DayNight Spa in New Digha,
                 Digha, and explore our peaceful wellness environment created
                 for relaxation, massage and spa treatments.
               </p>
@@ -49,7 +49,7 @@ const GalleryPreview = () => {
             {/* View Gallery Button */}
             <Link
               to="/gallery"
-              aria-label="View the complete Simran Day/Night Spa gallery in Digha"
+              aria-label="View the complete Simran DayNight Spa gallery in Digha"
               className="group inline-flex w-fit items-center gap-2 rounded-full border border-[#C6A96B]/60 bg-white/70 px-5 py-3 text-sm font-semibold text-[#3F4A38] shadow-sm backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#C6A96B] hover:bg-white hover:shadow-md"
             >
               View Full Gallery
@@ -66,7 +66,7 @@ const GalleryPreview = () => {
         {/* Gallery Grid */}
         <div
           className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3"
-          aria-label="Simran Day/Night Spa gallery preview"
+          aria-label="Simran DayNight Spa gallery preview"
         >
           {galleryData.map((item, index) => (
             <FadeIn
@@ -76,14 +76,14 @@ const GalleryPreview = () => {
             >
               <Link
                 to="/gallery"
-                aria-label={`View ${item.title} in the Simran Day/Night Spa gallery`}
+                aria-label={`View ${item.title} in the Simran DayNight Spa gallery`}
                 className={`group relative block overflow-hidden rounded-[1.5rem] border border-white/70 bg-white shadow-[0_8px_25px_rgba(63,74,56,0.07)] ${
                   index === 0 ? "sm:row-span-2" : ""
                 }`}
               >
                 <img
                   src={item.image}
-                  alt={`${item.title} at Simran Day/Night Spa in Digha`}
+                  alt={`${item.title} at Simran DayNight Spa in Digha`}
                   className={`w-full object-cover transition-transform duration-700 group-hover:scale-110 ${
                     index === 0
                       ? "h-full min-h-[200px] sm:min-h-[200px]"

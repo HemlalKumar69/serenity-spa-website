@@ -13,7 +13,7 @@ const Hero = () => {
   return (
     <section
       className="relative min-h-[calc(100vh-80px)] overflow-hidden bg-[#EFF2E7]"
-      aria-label="Simran Day/Night Spa and Massage Center in Digha"
+      aria-label="Simran DayNight Spa and Massage Center in Digha"
     >
       {/* =========================
           BACKGROUND IMAGE
@@ -69,7 +69,7 @@ const Hero = () => {
 
           <p className="mt-6 max-w-2xl text-base leading-7 text-white/90 sm:text-lg sm:leading-8">
             Relax, rejuvenate and reconnect at{" "}
-            <strong>Simran Day/Night Spa</strong> in New Digha.
+            <strong>Simran DayNight Spa</strong> in New Digha.
             Enjoy professional Swedish massage, deep tissue massage,
             aromatherapy, hot stone therapy, body spa and facial
             treatments in a peaceful wellness environment.
@@ -116,7 +116,7 @@ const Hero = () => {
             {/* CALL */}
             <a
               href={`tel:+${phoneNumber}`}
-              aria-label="Call Simran Day/Night Spa in Digha"
+              aria-label="Call Simran DayNight Spa in Digha"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-[#D9C7A2] bg-white/80 px-6 py-3 text-sm font-semibold text-[#52624D] shadow-sm backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:bg-[#F1F3EC] hover:shadow-md"
             >
               <Phone size={18} />
@@ -129,7 +129,7 @@ const Hero = () => {
               href={`https://wa.me/${phoneNumber}?text=Hello%20Simran%20Day%20%26%20Night,%20I%20would%20like%20to%20know%20more%20about%20your%20spa%20and%20massage%20services.`}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Contact Simran Day/Night Spa on WhatsApp"
+              aria-label="Contact Simran DayNight Spa on WhatsApp"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-[#C9D1C3] bg-[#F1F3EC]/90 px-6 py-3 text-sm font-semibold text-[#52624D] shadow-sm backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:bg-[#E5EBDD] hover:shadow-md"
             >
               <MessageCircle size={18} />
@@ -166,7 +166,7 @@ const Hero = () => {
 
             <div>
               <p className="text-2xl font-bold sm:text-3xl">
-                4.9★
+                4.9 ★
               </p>
 
               <p className="mt-1 text-xs text-white/70 sm:text-sm">

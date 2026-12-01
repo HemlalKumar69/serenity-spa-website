@@ -9,7 +9,7 @@ const ServiceCard = ({ service }) => {
       <div className="relative h-64 overflow-hidden">
         <img
           src={service.image}
-          alt={`${service.title} spa and massage treatment at Simran Day/Night Spa in Digha`}
+          alt={`${service.title} spa and massage treatment at Simran DayNight Spa in Digha`}
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
           loading="lazy"
           decoding="async"
@@ -51,7 +51,7 @@ const ServiceCard = ({ service }) => {
         {/* Explore Link */}
         <Link
           to={`/services/${service.id}`}
-          aria-label={`Explore ${service.title} treatment at Simran Day/Night Spa in Digha`}
+          aria-label={`Explore ${service.title} treatment at Simran DayNight Spa in Digha`}
           className="group/link mt-auto inline-flex items-center gap-2 pt-5 text-sm font-semibold text-[#7C6436] transition-colors duration-300 hover:text-[#3F4A38]"
         >
           Explore Treatment

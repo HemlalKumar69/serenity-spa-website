@@ -26,7 +26,7 @@ const Intro = () => {
             <div className="relative overflow-hidden rounded-[2rem] shadow-[0_25px_60px_rgba(63,74,56,0.15)]">
               <img
                 src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=90"
-                alt="Relaxing spa and massage treatment at Simran Day/Night Spa in Digha"
+                alt="Relaxing spa and massage treatment at Simran DayNight Spa in Digha"
                 className="h-[420px] w-full object-cover transition-transform duration-700 hover:scale-105 sm:h-[520px]"
                 loading="lazy"
                 decoding="async"
@@ -74,7 +74,7 @@ const Intro = () => {
               <span className="h-px w-10 bg-[#C6A96B]" />
 
               <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#8D713D] sm:text-sm">
-                Welcome to Simran Day/Night Spa in Digha
+                Welcome to Simran DayNight Spa in Digha
               </p>
             </div>
 
@@ -101,7 +101,7 @@ const Intro = () => {
             <p className="mt-6 text-base leading-8 text-[#62675E]">
               At{" "}
               <strong className="font-semibold text-[#3F4A38]">
-                Simran Day/Night Spa
+                Simran DayNight Spa
               </strong>
               , we provide a peaceful wellness experience for guests
               looking to relax, refresh and take a break from everyday
@@ -181,7 +181,7 @@ const Intro = () => {
 
             <Link
               to="/about"
-              aria-label="Learn more about Simran Day/Night Spa in Digha"
+              aria-label="Learn more about Simran DayNight Spa in Digha"
               className="group mt-9 inline-flex items-center gap-2 rounded-full bg-[#3F4A38] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_10px_30px_rgba(63,74,56,0.18)] transition-all duration-300 hover:-translate-y-1 hover:bg-[#30382B] hover:shadow-[0_15px_35px_rgba(63,74,56,0.25)]"
             >
               Discover More

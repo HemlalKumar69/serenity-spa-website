@@ -82,7 +82,7 @@ const LocationMap = () => {
             id="location-heading"
             className="text-3xl font-semibold leading-[1.12] tracking-tight text-[#252923] sm:text-4xl lg:text-5xl"
           >
-            Find Simran Day/Night Spa in
+            Find Simran DayNight Spa in
             <span className="mt-2 block font-light italic text-[#3F4A38]">
               New Digha, West Bengal
             </span>
@@ -94,7 +94,7 @@ const LocationMap = () => {
           </div>
 
           <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-[#62675E] sm:text-base">
-            Visit Simran Day/Night Spa in New Digha, Digha, West Bengal
+            Visit Simran DayNight Spa in New Digha, Digha, West Bengal
             for relaxing spa and massage treatments. Use the map below
             to find our location and get directions.
           </p>
@@ -114,7 +114,7 @@ const LocationMap = () => {
 
               <div>
                 <h3 className="text-lg font-semibold text-[#252923]">
-                  Simran Day/Night Spa
+                  Simran DayNight Spa
                 </h3>
 
                 <p className="mt-1 max-w-2xl text-sm leading-6 text-[#62675E]">
@@ -144,7 +144,7 @@ const LocationMap = () => {
               <button
                 type="button"
                 onClick={handleDirections}
-                aria-label="Get directions to Simran Day/Night Spa in Digha"
+                aria-label="Get directions to Simran DayNight Spa in Digha"
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-[#3F4A38] px-5 py-2.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#30382B] hover:shadow-lg"
               >
                 <Navigation size={17} aria-hidden="true" />
@@ -176,7 +176,7 @@ const LocationMap = () => {
         <div className="relative h-[400px] w-full overflow-hidden rounded-[1.5rem] border border-white/80 bg-white p-1.5 shadow-[0_15px_45px_rgba(63,74,56,0.10)] sm:h-[450px]">
           <div className="relative h-full w-full overflow-hidden rounded-[1.2rem]">
             <iframe
-              title="Simran Day/Night Spa location in New Digha, Digha, West Bengal"
+              title="Simran DayNight Spa location in New Digha, Digha, West Bengal"
               src={`https://www.google.com/maps?q=${SPA_LOCATION.latitude},${SPA_LOCATION.longitude}&z=16&output=embed`}
               className="h-full w-full border-0"
               loading="lazy"
@@ -188,7 +188,7 @@ const LocationMap = () => {
             <button
               type="button"
               onClick={handleOpenMap}
-              aria-label="Open Simran Day/Night Spa location in Google Maps"
+              aria-label="Open Simran DayNight Spa location in Google Maps"
               className="absolute right-4 top-4 inline-flex items-center gap-2 rounded-full border border-white/60 bg-white/95 px-4 py-2.5 text-xs font-semibold text-[#3F4A38] shadow-lg backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-white"
             >
               <ExternalLink size={15} aria-hidden="true" />
@@ -212,7 +212,7 @@ const LocationMap = () => {
             <strong className="font-semibold text-[#3F4A38]">
               body massage in Digha
             </strong>
-            ? Visit Simran Day/Night Spa and explore our wellness
+            ? Visit Simran DayNight Spa and explore our wellness
             treatments.
           </p>
         </div>

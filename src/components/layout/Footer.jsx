@@ -53,7 +53,7 @@ const Footer = () => {
       </div>
 
       <div className="border-t border-gray-800 px-4 py-5 text-center text-sm text-gray-500">
-        © {new Date().getFullYear()} Simran Day/Night Spa. All rights reserved.
+        © {new Date().getFullYear()} Simran DayNight Spa. All rights reserved.
       </div>
     </footer>
   );

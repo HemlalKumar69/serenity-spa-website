@@ -58,7 +58,7 @@ const FeaturedServices = () => {
 
             <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-[#62675E]">
               Explore the spa and massage treatments available at
-              Simran Day/Night Spa in New Digha, Digha. Choose from
+              Simran DayNight Spa in New Digha, Digha. Choose from
               relaxing and wellness-focused treatments designed to
               help you unwind and feel refreshed.
             </p>

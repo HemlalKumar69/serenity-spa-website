@@ -74,7 +74,7 @@ const WhyChooseUs = () => {
 
             {/* Description */}
             <p className="mt-5 text-base leading-7 text-[#62675E]">
-              At Simran Day/Night Spa in New Digha, every detail is designed
+              At Simran DayNight Spa in New Digha, every detail is designed
               to help you feel comfortable, relaxed and cared for during your
               spa and massage experience.
             </p>

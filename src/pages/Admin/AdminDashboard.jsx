@@ -485,7 +485,7 @@ const AdminDashboard = () => {
                                 </span>
 
                                 <h1 className="text-xl sm:text-2xl font-bold">
-                                    Simran Day/Night Spa
+                                    Simran DayNight Spa
                                 </h1>
                             </div>
 

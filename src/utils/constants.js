@@ -1,10 +1,10 @@
 export const API_BASE_URL =
   "https://serenity-spa-website.onrender.com";
 
-// Simran Day/Night Spa Business Location
+// Simran DayNight Spa Business Location
 
 export const SPA_LOCATION = {
-  name: "Simran Day/Night Spa",
+  name: "Simran DayNight Spa",
 
   address:
     "Plot No. 373-534, N2 Sector, New Digha, Digha, West Bengal 721428",

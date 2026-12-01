@@ -13,7 +13,7 @@ const CTA = () => {
   const phoneNumber = "919341314387";
 
   const whatsappMessage =
-    "Hello Simran Day/Night Spa, I would like to know more about your spa and massage services.";
+    "Hello Simran DayNight Spa, I would like to know more about your spa and massage services.";
 
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
     whatsappMessage
@@ -79,7 +79,7 @@ const CTA = () => {
           <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-[#E5E9DE] sm:text-base">
             Give yourself the care you deserve at{" "}
             <strong className="font-semibold text-white">
-              Simran Day/Night Spa
+              Simran DayNight Spa
             </strong>{" "}
             in New Digha, Digha. Book a relaxing spa or massage treatment
             and enjoy a peaceful wellness experience.
@@ -105,7 +105,7 @@ const CTA = () => {
 
             <a
               href={`tel:+${phoneNumber}`}
-              aria-label="Call Simran Day/Night Spa in Digha"
+              aria-label="Call Simran DayNight Spa in Digha"
               className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-[#D9C7A2]/60 px-7 py-3.5 text-sm font-semibold text-[#FFFDF8] transition-all duration-300 hover:-translate-y-1 hover:bg-[#FFFDF8]/10 sm:w-auto"
             >
               <Phone size={17} aria-hidden="true" />
@@ -121,7 +121,7 @@ const CTA = () => {
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Chat with Simran Day/Night Spa on WhatsApp"
+              aria-label="Chat with Simran DayNight Spa on WhatsApp"
               className="inline-flex items-center gap-2 rounded-full border border-[#D9C7A2]/30 bg-[#FFFDF8]/5 px-6 py-3 text-sm font-medium text-[#E5E9DE] backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:bg-[#FFFDF8]/10"
             >
               <MessageCircle

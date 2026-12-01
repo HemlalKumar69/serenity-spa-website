@@ -40,7 +40,7 @@ const Stats = () => {
           id="spa-stats-heading"
           className="sr-only"
         >
-          Simran Day/Night Spa in Digha – Experience and Wellness Highlights
+          Simran Day/\Night Spa in Digha – Experience and Wellness Highlights
         </h2>
 
         <div className="grid grid-cols-2 gap-8 lg:grid-cols-4">
