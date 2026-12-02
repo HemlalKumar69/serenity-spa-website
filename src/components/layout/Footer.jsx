@@ -34,10 +34,10 @@ const Footer = () => {
           <h3 className="text-lg font-semibold">Our Services</h3>
 
           <div className="mt-4 flex flex-col gap-3 text-sm text-gray-400">
-            <span>Swedish Massage</span>
-            <span>Deep Tissue Massage</span>
-            <span>Aromatherapy</span>
-            <span>Body Spa</span>
+            <Link to="/contact">Swedish Massage</Link>
+            <Link to="/contact">Deep Tissue Massage</Link>
+            <Link to="/contact">Aromatherapy</Link>
+            <Link to="/contact">Body Spa</Link>
           </div>
         </div>
 
