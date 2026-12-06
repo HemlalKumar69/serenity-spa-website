@@ -17,8 +17,8 @@ const Home = () => {
   return (
     <>
       <SEO
-        title="Simran Day/Night Spa in Digha | Massage & Wellness"
-        description="Visit Simran Day/Night Spa in New Digha for Swedish massage, deep tissue massage, aromatherapy, hot stone therapy, body spa and facial treatments. Explore our wellness services and booking information."
+        title="Massage Spa in New Digha | Simran Day/Night Spa"
+        description="Looking for a massage spa in New Digha, Digha? Visit Simran Day/Night Spa for Swedish massage, deep tissue massage, aromatherapy, hot stone therapy and relaxing wellness treatments."
         canonical="/"
       />
 
