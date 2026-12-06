@@ -405,8 +405,8 @@ const ServiceDetails = () => {
     : "Service Not Found | Simran Day/Night Spa";
 
   const seoDescription = service
-    ? `Experience ${service.title.toLowerCase()} at Simran Day/Night Spa in New Digha, Digha, West Bengal. Explore treatment details and book your appointment.`
-    : "The requested spa treatment was not found. Explore all spa and massage services at Simran Day/Night Spa in Digha.";
+  ? `Explore ${service.title.toLowerCase()} at Simran Day/Night Spa in New Digha, West Bengal. View treatment details and appointment information.`
+  : "This spa treatment page could not be found. Browse available massage and wellness services at Simran Day/Night Spa in Digha.";
 
   // If service doesn't exist
   if (!service) {

@@ -1,3 +1,4 @@
+
 import SEO from "../../components/common/SEO";
 
 import Hero from "../../components/home/Hero";
@@ -16,8 +17,8 @@ const Home = () => {
   return (
     <>
       <SEO
-        title="Simran Day/Night Spa & Massage Center in Digha"
-        description="Simran Day/Night Spa in New Digha, Digha offers relaxing Swedish massage, deep tissue massage, aromatherapy, hot stone therapy, body spa and facial treatments."
+        title="Simran Day/Night Spa in Digha | Massage & Wellness"
+        description="Visit Simran Day/Night Spa in New Digha for Swedish massage, deep tissue massage, aromatherapy, hot stone therapy, body spa and facial treatments. Explore our wellness services and booking information."
         canonical="/"
       />
 
