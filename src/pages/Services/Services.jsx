@@ -9,11 +9,13 @@ const Services = () => {
   return (
     <>
 
-      <SEO
-        title="Massage & Spa Services in Digha | Simran Day/Night Spa"
-        description="Explore massage and spa services at Simran Day/Night Spa in New Digha, Digha, West Bengal. Discover available Swedish massage, deep tissue massage, aromatherapy and other wellness treatments."
-        canonical="/services"
-      />
+      
+<SEO
+  title="Massage Services in New Digha, Digha | Simran Spa"
+  description="Explore massage services at Simran Day/Night Spa in New Digha, Digha, West Bengal. Discover Swedish massage, deep tissue massage, aromatherapy, hot stone therapy and other spa treatments."
+  canonical="/services"
+/>
+
 
       {/* ==================== HERO ==================== */}
       <section
