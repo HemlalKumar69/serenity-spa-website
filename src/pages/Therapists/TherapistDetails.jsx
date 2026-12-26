@@ -433,6 +433,7 @@ const TherapistDetails = () => {
           title={seoTitle}
           description={seoDescription}
           canonical={`/therapists/${id}`}
+          noIndex={true}
         />
 
         <section

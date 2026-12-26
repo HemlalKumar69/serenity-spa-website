@@ -396,8 +396,8 @@ const Therapists = () => {
     <>
       {/* ==================== SEO ==================== */}
       <SEO
-        title="Spa Therapists in Digha | Simran Day/Night Spa"
-        description="Meet the wellness professionals at Simran Day/Night Spa in New Digha, Digha, West Bengal. Explore our spa and massage team and book your wellness appointment."
+        title="Massage Therapists in Digha | Simran Day/Night Spa"
+        description="Meet the spa and massage therapists at Simran Day/Night Spa in New Digha, West Bengal. Learn about our wellness team and explore personalized massage and spa treatments."
         canonical="/therapists"
       />
 

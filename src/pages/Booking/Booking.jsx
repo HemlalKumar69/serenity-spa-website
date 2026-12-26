@@ -449,7 +449,7 @@ const Booking = () => {
       {/* ==================== SEO ==================== */}
       <SEO
         title="Book Spa & Massage in Digha | Simran Day/Night Spa"
-        description="Book your spa and massage appointment at Simran Day/Night Spa in New Digha, Digha, West Bengal. Choose your preferred treatment, date and time."
+        description="Book a spa and massage appointment at Simran Day/Night Spa in New Digha, Digha, West Bengal. Explore our wellness treatments, select your preferred date and time, and contact our team for appointment confirmation."
         canonical="/booking"
       />
 
@@ -693,7 +693,7 @@ const Booking = () => {
                   <div className="mt-6 space-y-4">
                     {/* Phone */}
                     <a
-                      href="tel:+9199423764687"
+                      href="tel:+919942376468"
                       aria-label="Call Simran DayNight Spa in Digha"
                       className="group flex items-center gap-3 text-sm font-medium text-[#62675E] transition hover:text-[#3F4A38]"
                     >

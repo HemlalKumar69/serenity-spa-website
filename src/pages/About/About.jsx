@@ -36,8 +36,8 @@ const About = () => {
     <>
 
     <SEO
-  title="About Simran Day/Night Spa in Digha"
-  description="Learn about Simran Day/Night Spa in New Digha, Digha, West Bengal. Discover our peaceful spa environment, wellness approach, massage treatments and commitment to guest comfort."
+  title="About Us | Simran Day/Night Spa in Digha"
+  description="Learn about Simran Day/Night Spa in New Digha, Digha, West Bengal. Explore our spa and massage services, wellness approach and commitment to guest comfort."
   canonical="/about"
 />
 
@@ -121,7 +121,7 @@ const About = () => {
               <div className="relative overflow-hidden rounded-[2rem] shadow-[0_25px_60px_rgba(63,74,56,0.15)]">
                 <img
                   src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=85"
-                  alt="Relaxing spa environment at Simran DayNight Spa in New Digha, Digha"
+                  alt="Peaceful massage and wellness spa interior at Simran DayNight Spa in New Digha, Digha, West Bengal"
                   className="h-[420px] w-full object-cover transition-transform duration-700 hover:scale-105 sm:h-[500px]"
                   loading="lazy"
                   decoding="async"

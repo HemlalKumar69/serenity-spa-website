@@ -758,7 +758,7 @@ const Contact = () => {
       {/* ==================== SEO ==================== */}
       <SEO
         title="Contact Simran Day/Night Spa in Digha | Call & WhatsApp"
-        description="Contact Simran Day/Night Spa in New Digha, Digha, West Bengal. Call, WhatsApp or send an enquiry about our spa and massage treatments."
+        description="Get in touch with Simran Day/Night Spa in New Digha, Digha, West Bengal. Call or WhatsApp us for spa appointments, massage services, treatment information and location details."
         canonical="/contact"
       />
 

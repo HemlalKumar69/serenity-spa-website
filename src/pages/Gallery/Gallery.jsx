@@ -429,10 +429,10 @@ const Gallery = () => {
     <>
       {/* ==================== SEO ==================== */}
       <SEO
-        title="Spa Gallery in Digha | Simran Day/Night Spa"
-        description="Explore photos of Simran Day/Night Spa in New Digha, Digha, West Bengal. View our spa atmosphere, relaxing environment and wellness experience."
-        canonical="/gallery"
-      />
+  title="Spa Gallery in Digha | Simran Day/Night Spa"
+  description="Explore the photo gallery of Simran Day/Night Spa in New Digha, Digha, West Bengal. Discover our relaxing spa interiors, massage environment and wellness experience."
+  canonical="/gallery"
+/>
 
       {/* ==================== HERO ==================== */}
       <section

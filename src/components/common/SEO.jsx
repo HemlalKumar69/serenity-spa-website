@@ -130,9 +130,9 @@ const SEO = ({
     ? `${siteUrl}${canonical.startsWith("/") ? canonical : `/${canonical}`}`
     : `${siteUrl}/`;
 
-  const imageUrl = image.startsWith("http")
-    ? image
-    : `${siteUrl}${image.startsWith("/") ? image : `/${image}`}`;
+  const imageUrl = /^https?:\/\//i.test(image)
+  ? image
+  : `${siteUrl}${image.startsWith("/") ? image : `/${image}`}`;
 
   const robotsContent = noIndex
     ? "noindex, nofollow"
