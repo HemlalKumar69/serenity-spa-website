@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 
 const Hero = () => {
-  const phoneNumber = "919341314387";
+  const phoneNumber = "919942376468";
 
   return (
     <section

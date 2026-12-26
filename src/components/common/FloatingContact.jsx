@@ -1,7 +1,7 @@
 import { Phone, MessageCircle } from "lucide-react";
 
 const FloatingContact = () => {
-  const phoneNumber = "919341314387";
+  const phoneNumber = "919942376468";
 
   return (
     <div className="fixed bottom-6 right-5 z-[9999] flex flex-col gap-3">

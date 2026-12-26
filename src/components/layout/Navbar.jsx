@@ -77,11 +77,11 @@ const Navbar = () => {
 
           {/* ==================== PHONE ==================== */}
           <a
-            href="tel:+919341314387"
+            href="tel:+919942376468"
             className="hidden items-center gap-2 text-sm font-medium text-[#525852] transition-colors hover:text-[#3F4A38] xl:flex"
           >
             <Phone size={16} className="text-[#8D713D]" />
-            +91 9341314387
+            +91 9942376468
           </a>
 
           {/* ==================== BOOKING BUTTON ==================== */}
@@ -139,12 +139,12 @@ const Navbar = () => {
 
             {/* ==================== MOBILE PHONE ==================== */}
             <a
-              href="tel:+919341314387"
+              href="tel:+919942376468"
               onClick={closeMenu}
               className="mt-2 flex items-center gap-2 rounded-xl px-4 py-3.5 text-sm font-medium text-[#525852] transition hover:bg-white hover:text-[#3F4A38]"
             >
               <Phone size={17} className="text-[#8D713D]" />
-              +91 9341314387
+              +91 9942376468
             </a>
 
             {/* ==================== MOBILE BOOKING ==================== */}

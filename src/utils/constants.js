@@ -13,7 +13,7 @@ export const SPA_LOCATION = {
 
   longitude: 87.5021155,
 
-  phone: "+91 9341314387",
+  phone: "+91 9942376468",
 
   googleMapsUrl:
     "https://maps.app.goo.gl/kJkAqDyxiSV2Tcty5",

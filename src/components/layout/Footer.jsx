@@ -47,7 +47,7 @@ const Footer = () => {
 
           <div className="mt-4 space-y-3 text-sm text-gray-400">
             <p>721428, Digha kolkata</p>
-            <p>+91 9341314387</p>
+            <p>+91 9942376468</p>
           </div>
         </div>
       </div>

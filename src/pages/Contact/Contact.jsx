@@ -28,7 +28,7 @@
 //   const [loading, setLoading] = useState(false);
 //   const [error, setError] = useState("");
 
-//   const phoneNumber = "919341314387";
+//   const phoneNumber = "919942376468";
 
 //   const whatsappMessage =
 //     "Hello Simran DayNight Spa, I would like to know more about your spa and massage services.";
@@ -267,7 +267,7 @@
 //                           aria-label="Call Simran DayNight Spa in Digha"
 //                           className="mt-1 block text-sm text-[#62675E] transition hover:text-[#3F4A38]"
 //                         >
-//                           +91 9341314387
+//                           +91 9942376468
 //                         </a>
 //                       </div>
 //                     </div>
@@ -680,7 +680,7 @@ const Contact = () => {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
-  const phoneNumber = "919341314387";
+  const phoneNumber = "919942376468";
 
   const whatsappMessage =
     "Hello Simran DayNight Spa, I would like to know more about your spa and massage services.";
@@ -926,7 +926,7 @@ const Contact = () => {
                           aria-label="Call Simran DayNight Spa in Digha"
                           className="mt-1 block text-sm text-[#62675E] transition hover:text-[#3F4A38]"
                         >
-                          +91 9341314387
+                          +91 9942376468
                         </a>
                       </div>
                     </div>

@@ -13,7 +13,7 @@
 // import FadeIn from "../../components/common/FadeIn";
 
 // const Booking = () => {
-//   const phoneNumber = "919341314387";
+//   const phoneNumber = "919942376468";
 
 //   const whatsappMessage =
 //     "Hello Simran DayNight Spa, I would like to know more about your spa and massage services.";
@@ -264,7 +264,7 @@
 //                   <div className="mt-6 space-y-4">
 //                     {/* Phone */}
 //                     <a
-//                       href="tel:+919341314387"
+//                       href="tel:+919942376468"
 //                       aria-label="Call Simran DayNight Spa in Digha"
 //                       className="group flex items-center gap-3 text-sm font-medium text-[#62675E] transition hover:text-[#3F4A38]"
 //                     >
@@ -275,7 +275,7 @@
 //                         <Phone size={18} />
 //                       </span>
 
-//                       +91 9341314387
+//                       +91 9942376468
 //                     </a>
 
 //                     {/* Location */}
@@ -299,7 +299,7 @@
 //                   <div className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
 //                     {/* Call */}
 //                     <a
-//                       href="tel:+919341314387"
+//                       href="tel:+919942376468"
 //                       aria-label="Call Simran DayNight Spa"
 //                       className="group inline-flex items-center justify-center gap-2 rounded-full bg-[#3F4A38] px-5 py-3.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:bg-[#30382B] hover:shadow-lg"
 //                     >
@@ -435,7 +435,7 @@ import FadeIn from "../../components/common/FadeIn";
 import SEO from "../../components/common/SEO";
 
 const Booking = () => {
-  const phoneNumber = "919341314387";
+  const phoneNumber = "919942376468";
 
   const whatsappMessage =
     "Hello Simran DayNight Spa, I would like to know more about your spa and massage services.";
@@ -693,7 +693,7 @@ const Booking = () => {
                   <div className="mt-6 space-y-4">
                     {/* Phone */}
                     <a
-                      href="tel:+919341314387"
+                      href="tel:+9199423764687"
                       aria-label="Call Simran DayNight Spa in Digha"
                       className="group flex items-center gap-3 text-sm font-medium text-[#62675E] transition hover:text-[#3F4A38]"
                     >
@@ -704,7 +704,7 @@ const Booking = () => {
                         <Phone size={18} />
                       </span>
 
-                      +91 9341314387
+                      +91 9942376468
                     </a>
 
                     {/* Location */}
@@ -728,7 +728,7 @@ const Booking = () => {
                   <div className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
                     {/* Call */}
                     <a
-                      href="tel:+919341314387"
+                      href="tel:+919942376468"
                       aria-label="Call Simran DayNight Spa"
                       className="group inline-flex items-center justify-center gap-2 rounded-full bg-[#3F4A38] px-5 py-3.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:bg-[#30382B] hover:shadow-lg"
                     >

@@ -10,7 +10,7 @@ import { Link } from "react-router-dom";
 import FadeIn from "../common/FadeIn";
 
 const CTA = () => {
-  const phoneNumber = "919341314387";
+  const phoneNumber = "919942376468";
 
   const whatsappMessage =
     "Hello Simran DayNight Spa, I would like to know more about your spa and massage services.";
